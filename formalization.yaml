@@ -1,8 +1,8 @@
 {
   "version": "v0.4",
   "project": {
-    "name": "Bose–Einstein Condensation and Plasmon Concentration in the High-Density Three-Dimensional Coulomb Bose Gas",
-    "description": "We study the zero-temperature canonical Coulomb Bose gas (one-component bosonic jellium) of N ≥ 1 identical bosons on a three-dimensional periodic cube of side length ℓ > 0, volume V = ℓ³, and density d = N/V, interacting via the neutralized periodic Coulomb Green function (with zero constant mode representing the uniform neutralizing background) in plasma units where the single-particle kinetic symbol is t_p = ‖p‖² for p = (2π/ℓ)k (k ∈ ℤ³), the Bogoliubov–plasmon dispersion is e_p = √(1 + t_p²), and the pair interaction form carries prefactor 1/(4N) over ordered distinct labels (corresponding in position space to (1/(4d)) ∑_{i≠j} G_ℓ(x_i - x_j) with G_ℓ(z) = 1/(4πr) + H(z) for 0 < r ≤ ℓ/8). Working in the full permutation-symmetric complex periodic H¹ form domain without ultraviolet or local occupation cutoffs, we establish existence, H² regularity, zero total momentum, strictly positive vacuum amplitude, and uniqueness up to a global phase of the canonical ground state for every box (ℓ > 0, N ≥ 1), together with a complete real symmetric eigenbasis, the position-space point-charge eigen-equation almost everywhere, and the one-sided positive-frequency longitudinal density f-sum probability measure ν_p for every nonzero reciprocal vector p ≠ 0 (independent of the choice of ground state and eigenbasis). In the high-density regime d → ∞ uniformly over all boxes ℓ ≥ 1 with no upper restriction on volume growth, we prove uniform Bose–Einstein condensation 0 ≤ 1 - q_0 ≤ (972 c + 1)/d (where c = Γ(1/4)²/(96 π^(5/2))) and uniform convergence of both the scaled depletion error |d(1 - q_0) - V⁻¹ ∑_{p≠0} h_p| and the (1 + ‖p‖²)-weighted occupation distance per volume V⁻¹ ∑_{p≠0} (1 + ‖p‖²)|N_p - h_p| to zero, where h_p = (e_p - t_p)²/(4 t_p e_p) is the discrete Bogoliubov occupation profile. In the joint large-volume high-density limit ℓ → ∞, d → ∞ at arbitrary relative rates, d(1 - q_0) converges to the exact continuum coefficient c = Γ(1/4)²/(96 π^(5/2)), and in atomic units with Wigner–Seitz radius r_s ↓ 0 and ℓ → ∞, (1 - q_0)/r_s^(3/4) converges to (16π)^(3/4)(4π/3)^(1/4) c. For the longitudinal density response at every nonzero wave vector p ≠ 0 and every box ℓ ≥ 1, d ≥ 1, we prove the uniform relative second-moment bound e_p⁻² ∫ (ω - e_p)² dν_p(ω) ≤ C ‖p‖² / (d^(2/7) max(1, ‖p‖)³), implying uniform relative concentration of ν_p at the plasmon–Bogoliubov dispersion e_p = √(1 + ‖p‖⁴) across all nonzero momenta and arbitrary box sizes, as well as uniform absolute mean-square concentration on every bounded momentum band 0 < ‖p‖² ≤ M (including lowest-shell modes ‖p‖ → 0 as ℓ → ∞). Along the way, we prove volume-uniform Foldy lower and upper ground-state energy bounds, an averaged spread rate V⁻¹ ∑_{p≠0} e_p⁻³ ∫ (ω - e_p)² dν_p ≤ C √((1 + log d)/d), convergence of the scaled local one-body density kernel for all bounded displacements, volume-uniform fourth-moment, Hessian, contact-deficit, electric-field, and short-range velocity-weighted Coulomb bounds, uniform k-particle marginal density bounds relative to Haar measure, exponential upper-tail crowding and simultaneous grid-count bounds, exponential simultaneous local shortage bounds with an explicit variational floor across the full labelled H¹ domain, exponential bounds on simultaneous local L² point-field oscillations for separated centres of quadratic growth, a fixed-box short-time point-potential product formula for ℓ > 2, and exponential bounds on simultaneous shortages of confined point-potential trajectories on fine dyadic time meshes. All 90 comparison targets in the CoulombBEC namespace are proved from first principles in Lean 4.36.0 using only Lean's three standard axioms (propext, Classical.choice, Quot.sound) and have been verified on Linux by both Lean's default kernel and con-ron (--jobs=2 --verified).",
+    "name": "Bose–Einstein Condensation and Sharp Plasmon Response in the High-Density Three-Dimensional Coulomb Bose Gas",
+    "description": "In the three-dimensional Coulomb Bose gas (bosonic jellium) at high density, Foldy's Bogoliubov theory predicts three hallmarks distinguishing charged bosons from neutral superfluids: a ground-state correlation energy per particle scaling as r_s^(-3/4) in the Wigner–Seitz radius r_s, macroscopic Bose–Einstein condensation (BEC) with leading depletion 1 - q_0 ~ c_at r_s^(3/4) (c_at ≈ 0.2114), and a gapped collective plasmon excitation branch replacing the acoustic phonon cone. Working directly with genuine 1/(4πr) Coulomb singularities in a uniform neutralizing background on periodic cubes of arbitrary side ℓ ≥ 1 (volume V = ℓ³, plasma density d = N/V ∝ r_s^(-3/4)) in the full permutation-symmetric periodic H¹ form domain with no ultraviolet or occupation cutoff, this Lean 4.36.0 formalization proves both BEC and sharp plasmon response at zero temperature without any upper restriction on box size. For every box (ℓ > 0, N ≥ 1), we establish existence, H² regularity, zero total momentum, strictly positive vacuum amplitude, and uniqueness up to a global phase of the canonical ground state, the position-space point-charge Schrödinger equation almost everywhere, and the basis-invariant positive-frequency longitudinal density f-sum probability measure ν_p for every nonzero wave vector p ≠ 0. Above a single volume-independent threshold in plasma density d, the unique canonical ground state exhibits uniform BEC with 0 ≤ 1 - q_0 ≤ (972 c_dep + 1)/d simultaneously for all ℓ ≥ 1, where c_dep = Γ(1/4)² / (96 π^(5/2)); as ℓ → ∞ and r_s ↓ 0 at arbitrary relative rates, (1 - q_0)/r_s^(3/4) converges to Foldy's exact constant c_at = √2 Γ(1/4)² / (12 · 3^(1/4) π^(3/2)) ≈ 0.211393 (equivalently d(1 - q_0) → c_dep), and the nonzero-momentum occupations converge per unit volume to the Bogoliubov profile h_p = (e_p - t_p)² / (4 t_p e_p) in (1 + ‖p‖²)-weighted ℓ¹. For the longitudinal dynamical structure factor, ν_p concentrates sharply on the gapped plasmon–Bogoliubov dispersion e_p = √(1 + ‖p‖⁴) across all nonzero wave vectors simultaneously, obeying the volume-uniform relative second-moment bound e_p⁻² ∫ (ω - e_p)² dν_p(ω) ≤ C ‖p‖² / (d^(2/7) max(1, ‖p‖)³) for all ℓ ≥ 1, d ≥ 1, and p ≠ 0, as well as uniform absolute concentration on every bounded momentum band 0 < ‖p‖² ≤ M (including lowest-shell modes ‖p‖ → 0). Along the way, we prove volume-uniform discrete Foldy lower and upper energy bounds, uniform k-particle marginal density bounds, exponential crowding, local shortage, and electrostatic-potential oscillation bounds, a fixed-box short-time point-potential product formula for ℓ > 2, and exponential bounds on simultaneous shortages of confined trajectories on fine dyadic time meshes. All 90 comparison targets in the CoulombBEC namespace are formally verified from first principles in Lean 4.36.0 using only standard axioms (propext, Classical.choice, Quot.sound) and have been checked on Linux by both Lean's default kernel and con-ron (--jobs=2 --verified).",
     "authors": [
       {
         "name": "Kou Misaki",
@@ -20,7 +20,7 @@
   },
   "sources": [
     {
-      "title": "Bose–Einstein Condensation and Plasmon Concentration in the High-Density Three-Dimensional Coulomb Bose Gas",
+      "title": "Bose–Einstein Condensation and Sharp Plasmon Response in the High-Density Three-Dimensional Coulomb Bose Gas",
       "authors": [
         {
           "name": "Kou Misaki",
@@ -30,7 +30,7 @@
       ],
       "type": "original-proof",
       "relationship": "other",
-      "note": "Self-contained formal proof of canonical ground-state existence and simplicity, all-box uniform Bose–Einstein condensation, the exact high-density Bogoliubov depletion coefficient Γ(1/4)²/(96 π^(5/2)) in arbitrary joint large-volume limits, all-mode longitudinal density f-sum concentration at the plasmon–Bogoliubov dispersion √(1 + ‖p‖⁴), the position-space point-charge eigen-equation, and uniform local particle-number, point-field, and confined-trajectory large-deviation bounds for the three-dimensional periodic Coulomb Bose gas. Eleven internal combinatorial detour and tile modules (CoulombBEC/PeriodicDetours.lean and CoulombBEC/Tile*.lean) adapt periodic-detour and packed-witness lemmas from the author's companion Apache-2.0 repository cubic-bose-hubbard-bec-lean (recorded under related_formalizations); all Coulomb model definitions, analytical estimates, and all 90 comparison targets are developed independently in this repository. The full mathematical roadmap is documented in docs/Proof.md."
+      "note": "Self-contained formal proof of canonical ground-state existence and simplicity, all-box uniform Bose–Einstein condensation, the exact high-density Bogoliubov depletion coefficient Γ(1/4)²/(96 π^(5/2)) in arbitrary joint large-volume limits, all-mode longitudinal density f-sum concentration at the plasmon–Bogoliubov dispersion √(1 + ‖p‖⁴), the position-space point-charge eigen-equation, and uniform local particle-number, electrostatic-potential, and confined-trajectory large-deviation bounds for the three-dimensional periodic Coulomb Bose gas. Eleven internal combinatorial detour and tile modules (CoulombBEC/PeriodicDetours.lean and CoulombBEC/Tile*.lean) adapt periodic-detour and separated-subset lemmas from the author's companion Apache-2.0 repository cubic-bose-hubbard-bec-lean (recorded under related_formalizations); all Coulomb model definitions, analytical estimates, and all 90 comparison targets are developed independently in this repository. The full mathematical roadmap is documented in docs/Proof.md."
     },
     {
       "title": "Charged Boson Gas",
@@ -40,13 +40,13 @@
       "type": "paper",
       "relationship": "background",
       "id": "https://doi.org/10.1103/PhysRev.124.649",
-      "location": "Physical Review 124, 649–658 (1961); Erratum, Physical Review 125, 2208 (1962)",
+      "location": "Physical Review 124, 649–651 (1961); Erratum, Physical Review 125, 2208 (1962), doi:10.1103/PhysRev.125.2208.3",
       "note": "Foundational Bogoliubov analysis of the high-density one-component charged Bose gas predicting the ground-state energy asymptotics, the depletion law 1 - q_0 ~ c r_s^(3/4), and the gapped plasmon–Bogoliubov dispersion. No theorem from this paper is assumed."
     },
     {
       "title": "Ground State of the Charged Bose Gas",
       "authors": [
-        "Marvin D. Girardeau"
+        "M. Girardeau"
       ],
       "type": "paper",
       "relationship": "background",
@@ -63,7 +63,7 @@
       "type": "paper",
       "relationship": "background",
       "id": "https://doi.org/10.1007/BF01012066",
-      "location": "Journal of Statistical Physics 12, 291–310 (1975)",
+      "location": "Journal of Statistical Physics 12, 291–310 (1975); Erratum, Journal of Statistical Physics 14, 465 (1976), doi:10.1007/BF01040705",
       "note": "Foundational proof of the existence of the thermodynamic limit for one-component jellium. No theorem from this paper is assumed."
     },
     {
@@ -75,7 +75,7 @@
       "type": "paper",
       "relationship": "background",
       "id": "https://doi.org/10.1007/s002200000353",
-      "location": "Communications in Mathematical Physics 217, 127–163 (2001)",
+      "location": "Communications in Mathematical Physics 217, 127–163 (2001); Erratum, Communications in Mathematical Physics 225, 219–221 (2002), doi:10.1007/s002201000580",
       "note": "Landmark rigorous proof of Foldy's high-density ground-state energy lower bound for the one-component charged Bose gas via box localization and Bogoliubov estimates. Here all Foldy lower and upper energy bounds, depletion limits, and response estimates are proved directly from scratch on the periodic cube without invoking results from this paper."
     },
     {
@@ -129,7 +129,7 @@
     {
       "id": "https://github.com/takkyu2/cubic-bose-hubbard-bec-lean/tree/7a1e0cbc6633c42036516b65c4211b0ca1f0aad2",
       "relationship": "adapts",
-      "note": "Companion Apache-2.0 Lean 4.36.0 repository sharing the Lean/Mathlib toolchain pins and Comparator workflow. Eleven internal detour and tile modules (CoulombBEC/PeriodicDetours.lean, TileAverages.lean, TileCost.lean, TileDisplacement.lean, TileDraws.lean, TileExpansion.lean, TileMultiplier.lean, TileRateSum.lean, TileRates.lean, TileReveal.lean, and TileScales.lean) adapt the combinatorial periodic-detour and packed-witness constructions from BH/ChoicesOfPaths.lean (blob 39189a8a4f819821d2c433f6269b2048c65e4f12) to inverse-square transverse decay on the periodic continuum grid. All physical model definitions, analytical estimates, and all 90 comparison targets are independent."
+      "note": "Companion Apache-2.0 Lean 4.36.0 repository sharing the Lean/Mathlib toolchain pins and Comparator workflow. Eleven internal detour and tile modules (CoulombBEC/PeriodicDetours.lean, TileAverages.lean, TileCost.lean, TileDisplacement.lean, TileDraws.lean, TileExpansion.lean, TileMultiplier.lean, TileRateSum.lean, TileRates.lean, TileReveal.lean, and TileScales.lean) adapt the combinatorial periodic-detour and separated-subset constructions from BH/ChoicesOfPaths.lean (blob 39189a8a4f819821d2c433f6269b2048c65e4f12) to inverse-square transverse decay on the periodic continuum grid. All physical model definitions, analytical estimates, and all 90 comparison targets are independent."
     }
   ],
   "classification": {

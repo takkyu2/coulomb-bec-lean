@@ -83,7 +83,7 @@ was modified** in any of the 1,376 `.lean` files:
 | VM-verified raw `Lean SHA256` (1,376 files) | `dd1008517faeeeeb70022530cc11cedf1088742b259aeb8ef39236dce3052aab` |
 | Packaged raw `Lean SHA256` (1,376 files) | `de13879cb8eab376d9bd36cfdb21f38785fc36f0ec6a48f8e3f4b7dc4fb26452` |
 | Comment-stripped Lean code SHA-256 (unchanged) | `df3bc02977a33f8bd1b6ae95ffe80c71192649906969073b9dd59e65f160ef9e` |
-| `Inputs SHA256` (1,390 verification inputs) | `fcd18e492820460e2666ded0ba45e599df2d4d2d51b3c898a526530ada73d6bc` |
+| `Inputs SHA256` (1,390 verification inputs) | `03051789a9c7d461af94b6c4d473d8e16752e27d6b554fa5d972433278a72bf1` |
 | Lean source inventory | 1,376 `module` files (1,374 in `Solution` closure, 0 unused; 104,149 total lines; max 990 lines) |
 | `docs/constants.out` cross-check | Exact 24-digit rational enclosures for $\pi$, $J$, $c_{\mathrm{dep}}$, atomic scale, and $c_{\mathrm{at}}$ |
 

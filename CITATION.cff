@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this Lean 4 formalization, please cite it using these metadata."
-title: "Bose-Einstein Condensation and Plasmon Concentration in the High-Density Three-Dimensional Coulomb Bose Gas (Lean 4 Formalization)"
+title: "Bose-Einstein Condensation and Sharp Plasmon Response in the High-Density Three-Dimensional Coulomb Bose Gas (Lean 4 Formalization)"
 type: software
 authors:
   - family-names: Misaki

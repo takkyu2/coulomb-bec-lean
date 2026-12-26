@@ -1,18 +1,33 @@
-# Bose–Einstein Condensation and Plasmon Concentration in the High-Density Three-Dimensional Coulomb Bose Gas
+# Bose–Einstein Condensation and Sharp Plasmon Response in the High-Density Three-Dimensional Coulomb Bose Gas
 
-This standalone Lean 4.36.0 formalization proves uniform Bose–Einstein
-condensation (BEC), the exact high-density Bogoliubov depletion coefficient
-$c_{\mathrm{dep}} = \Gamma(1/4)^2 / (96 \pi^{5/2})$, and concentration of the
-longitudinal density $f$-sum measure at the plasmon–Bogoliubov dispersion
-$e_p = \sqrt{1 + \lVert p \rVert^4}$ across all nonzero wave vectors for the
-zero-temperature canonical three-dimensional periodic Coulomb Bose gas
-(one-component bosonic jellium). It also establishes ground-state existence,
-simplicity, and $H^2$ regularity for every finite box, the position-space
-point-charge eigen-equation almost everywhere, uniform $k$-particle marginal
-bounds, exponential local particle-number and point-field large-deviation
-estimates, a fixed-box short-time point-potential product formula, and
-exponential bounds on simultaneous shortages of confined point-potential
-trajectories.
+This standalone Lean 4.36.0 formalization accompanies the paper *Bose–Einstein
+Condensation and Sharp Plasmon Response in the High-Density Three-Dimensional
+Coulomb Bose Gas*. In the three-dimensional Coulomb Bose gas (one-component
+bosonic jellium) at high density, Foldy's Bogoliubov theory predicts a
+ground-state correlation energy per particle scaling as $r_s^{-3/4}$ in the
+Wigner–Seitz radius $r_s$, macroscopic Bose–Einstein condensation (BEC) with
+leading depletion $1 - q_0 \sim c_{\mathrm{at}}\thinspace r_s^{3/4}$
+($c_{\mathrm{at}} \approx 0.2114$), and a gapped collective plasmon excitation
+branch replacing the acoustic phonon cone. Working directly with genuine
+$1/(4\pi r)$ Coulomb singularities in a uniform neutralizing background on
+periodic cubes of arbitrary side $\ell \ge 1$ with no ultraviolet or occupation
+cutoff, we prove uniform BEC ($1 - q_0 = O(1/d)$ for all $\ell \ge 1$ above a
+single threshold in plasma density $d = N/\ell^3 \propto r_s^{-3/4}$),
+convergence of $(1 - q_0)/r_s^{3/4}$ to Foldy's exact constant
+$c_{\mathrm{at}} = \sqrt{2}\thinspace \Gamma(1/4)^2 / (12 \cdot 3^{1/4}\pi^{3/2}) \approx 0.211393$
+(equivalently $`d(1 - q_0) \to c_{\mathrm{dep}} = \Gamma(1/4)^2 / (96 \pi^{5/2})`$)
+as $\ell \to \infty$ and $r_s \downarrow 0$ at arbitrary relative rates,
+$(1 + \lVert p \rVert^2)$-weighted $\ell^1$ convergence per unit volume of the
+nonzero-momentum occupations to the Bogoliubov profile, and volume-uniform
+concentration of the $f$-sum-weighted longitudinal density response $\nu_p$ on
+the gapped plasmon–Bogoliubov dispersion
+$e_p = \sqrt{1 + \lVert p \rVert^4}$ across all nonzero wave vectors. The
+formalization also establishes ground-state existence, simplicity, and $H^2$
+regularity for every finite box, the position-space point-charge eigen-equation
+almost everywhere, uniform $k$-particle marginal bounds, exponential local
+particle-number and electrostatic-potential oscillation estimates, a fixed-box
+short-time point-potential product formula, and exponential bounds on
+simultaneous shortages of confined point-potential trajectories.
 
 [Independent specification](Challenge.lean) · [Proofs](Solution.lean) ·
 [Theorem index](docs/Theorems.md) · [Proof guide](docs/Proof.md) ·
@@ -332,21 +347,25 @@ for the high-density three-dimensional Coulomb Bose gas and longitudinal
 density response. No theorem or numerical value from any external work is
 assumed in the Lean proofs:
 
-* **L. L. Foldy (1961)**, *Charged Boson Gas*, Phys. Rev. **124**, 649–658
+* **L. L. Foldy (1961)**, *Charged Boson Gas*, Phys. Rev. **124**, 649–651
   ([DOI](https://doi.org/10.1103/PhysRev.124.649); Erratum, Phys. Rev. **125**,
-  2208 (1962)): original Bogoliubov analysis predicting the high-density energy
-  asymptotics, depletion law $1 - q_0 \sim c_{\mathrm{at}} r_s^{3/4}$, and
-  gapped plasmon–Bogoliubov dispersion.
-* **M. D. Girardeau (1962)**, *Ground State of the Charged Bose Gas*, Phys.
+  2208 (1962), [DOI](https://doi.org/10.1103/PhysRev.125.2208.3)): original
+  Bogoliubov analysis predicting the high-density energy asymptotics, depletion
+  law $1 - q_0 \sim c_{\mathrm{at}} r_s^{3/4}$, and gapped plasmon–Bogoliubov
+  dispersion.
+* **M. Girardeau (1962)**, *Ground State of the Charged Bose Gas*, Phys.
   Rev. **127**, 1809–1818 ([DOI](https://doi.org/10.1103/PhysRev.127.1809)):
   variational pair-correlation study of the high-density charged Bose gas.
 * **E. H. Lieb and H. Narnhofer (1975)**, *The Thermodynamic Limit for Jellium*,
-  J. Stat. Phys. **12**, 291–310 ([DOI](https://doi.org/10.1007/BF01012066)):
-  foundational thermodynamic limit for one-component jellium.
+  J. Stat. Phys. **12**, 291–310 ([DOI](https://doi.org/10.1007/BF01012066);
+  Erratum, J. Stat. Phys. **14**, 465 (1976),
+  [DOI](https://doi.org/10.1007/BF01040705)): foundational thermodynamic limit
+  for one-component jellium.
 * **E. H. Lieb and J. P. Solovej (2001)**, *Ground State Energy of the
   One-Component Charged Bose Gas*, Commun. Math. Phys. **217**, 127–163
-  ([DOI](https://doi.org/10.1007/s002200000353)): rigorous proof of Foldy's
-  high-density ground-state energy lower bound.
+  ([DOI](https://doi.org/10.1007/s002200000353); Erratum, Commun. Math. Phys.
+  **225**, 219–221 (2002), [DOI](https://doi.org/10.1007/s002201000580)):
+  rigorous proof of Foldy's high-density ground-state energy lower bound.
 * **E. H. Lieb and J. P. Solovej (2004)**, *Ground State Energy of the
   Two-Component Charged Bose Gas*, Commun. Math. Phys. **252**, 485–534
   ([DOI](https://doi.org/10.1007/s00220-004-1144-1)): rigorous extension of
@@ -373,7 +392,7 @@ author's research direction and specification review, OpenAI Codex designed and
 implemented the Lean definitions, proofs, verification scripts, and
 documentation. Eleven internal detour and tile modules
 ([`CoulombBEC/PeriodicDetours.lean`](CoulombBEC/PeriodicDetours.lean) and
-`CoulombBEC/Tile*.lean`) adapt periodic-detour and packed-witness combinatorics
+`CoulombBEC/Tile*.lean`) adapt periodic-detour and separated-subset combinatorics
 from the author's companion Apache-2.0 repository
 [`cubic-bose-hubbard-bec-lean`](https://github.com/takkyu2/cubic-bose-hubbard-bec-lean/blob/7a1e0cbc6633c42036516b65c4211b0ca1f0aad2/BH/ChoicesOfPaths.lean);
 all physical model definitions, analytical estimates, and all 90 comparison
