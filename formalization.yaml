@@ -1,0 +1,1350 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Bose–Einstein Condensation and Plasmon Concentration in the High-Density Three-Dimensional Coulomb Bose Gas",
+    "description": "We study the zero-temperature canonical Coulomb Bose gas (one-component bosonic jellium) of N ≥ 1 identical bosons on a three-dimensional periodic cube of side length ℓ > 0, volume V = ℓ³, and density d = N/V, interacting via the neutralized periodic Coulomb Green function (with zero constant mode representing the uniform neutralizing background) in plasma units where the single-particle kinetic symbol is t_p = ‖p‖² for p = (2π/ℓ)k (k ∈ ℤ³), the Bogoliubov–plasmon dispersion is e_p = √(1 + t_p²), and the pair interaction form carries prefactor 1/(4N) over ordered distinct labels (corresponding in position space to (1/(4d)) ∑_{i≠j} G_ℓ(x_i - x_j) with G_ℓ(z) = 1/(4πr) + H(z) for 0 < r ≤ ℓ/8). Working in the full permutation-symmetric complex periodic H¹ form domain without ultraviolet or local occupation cutoffs, we establish existence, H² regularity, zero total momentum, strictly positive vacuum amplitude, and uniqueness up to a global phase of the canonical ground state for every box (ℓ > 0, N ≥ 1), together with a complete real symmetric eigenbasis, the position-space point-charge eigen-equation almost everywhere, and the one-sided positive-frequency longitudinal density f-sum probability measure ν_p for every nonzero reciprocal vector p ≠ 0 (independent of the choice of ground state and eigenbasis). In the high-density regime d → ∞ uniformly over all boxes ℓ ≥ 1 with no upper restriction on volume growth, we prove uniform Bose–Einstein condensation 0 ≤ 1 - q_0 ≤ (972 c + 1)/d (where c = Γ(1/4)²/(96 π^(5/2))) and uniform convergence of both the scaled depletion error |d(1 - q_0) - V⁻¹ ∑_{p≠0} h_p| and the (1 + ‖p‖²)-weighted occupation distance per volume V⁻¹ ∑_{p≠0} (1 + ‖p‖²)|N_p - h_p| to zero, where h_p = (e_p - t_p)²/(4 t_p e_p) is the discrete Bogoliubov occupation profile. In the joint large-volume high-density limit ℓ → ∞, d → ∞ at arbitrary relative rates, d(1 - q_0) converges to the exact continuum coefficient c = Γ(1/4)²/(96 π^(5/2)), and in atomic units with Wigner–Seitz radius r_s ↓ 0 and ℓ → ∞, (1 - q_0)/r_s^(3/4) converges to (16π)^(3/4)(4π/3)^(1/4) c. For the longitudinal density response at every nonzero wave vector p ≠ 0 and every box ℓ ≥ 1, d ≥ 1, we prove the uniform relative second-moment bound e_p⁻² ∫ (ω - e_p)² dν_p(ω) ≤ C ‖p‖² / (d^(2/7) max(1, ‖p‖)³), implying uniform relative concentration of ν_p at the plasmon–Bogoliubov dispersion e_p = √(1 + ‖p‖⁴) across all nonzero momenta and arbitrary box sizes, as well as uniform absolute mean-square concentration on every bounded momentum band 0 < ‖p‖² ≤ M (including lowest-shell modes ‖p‖ → 0 as ℓ → ∞). Along the way, we prove volume-uniform Foldy lower and upper ground-state energy bounds, an averaged spread rate V⁻¹ ∑_{p≠0} e_p⁻³ ∫ (ω - e_p)² dν_p ≤ C √((1 + log d)/d), convergence of the scaled local one-body density kernel for all bounded displacements, volume-uniform fourth-moment, Hessian, contact-deficit, electric-field, and short-range velocity-weighted Coulomb bounds, uniform k-particle marginal density bounds relative to Haar measure, exponential upper-tail crowding and simultaneous grid-count bounds, exponential simultaneous local shortage bounds with an explicit variational floor across the full labelled H¹ domain, exponential bounds on simultaneous local L² point-field oscillations for separated centres of quadratic growth, a fixed-box short-time point-potential product formula for ℓ > 2, and exponential bounds on simultaneous shortages of confined point-potential trajectories on fine dyadic time meshes. All 90 comparison targets in the CoulombBEC namespace are proved from first principles in Lean 4.36.0 using only Lean's three standard axioms (propext, Classical.choice, Quot.sound) and have been verified on Linux by both Lean's default kernel and con-ron (--jobs=2 --verified).",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      "Kou Misaki"
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Bose–Einstein Condensation and Plasmon Concentration in the High-Density Three-Dimensional Coulomb Bose Gas",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "Self-contained formal proof of canonical ground-state existence and simplicity, all-box uniform Bose–Einstein condensation, the exact high-density Bogoliubov depletion coefficient Γ(1/4)²/(96 π^(5/2)) in arbitrary joint large-volume limits, all-mode longitudinal density f-sum concentration at the plasmon–Bogoliubov dispersion √(1 + ‖p‖⁴), the position-space point-charge eigen-equation, and uniform local particle-number, point-field, and confined-trajectory large-deviation bounds for the three-dimensional periodic Coulomb Bose gas. Eleven internal combinatorial detour and tile modules (CoulombBEC/PeriodicDetours.lean and CoulombBEC/Tile*.lean) adapt periodic-detour and packed-witness lemmas from the author's companion Apache-2.0 repository cubic-bose-hubbard-bec-lean (recorded under related_formalizations); all Coulomb model definitions, analytical estimates, and all 90 comparison targets are developed independently in this repository. The full mathematical roadmap is documented in docs/Proof.md."
+    },
+    {
+      "title": "Charged Boson Gas",
+      "authors": [
+        "Leslie L. Foldy"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRev.124.649",
+      "location": "Physical Review 124, 649–658 (1961); Erratum, Physical Review 125, 2208 (1962)",
+      "note": "Foundational Bogoliubov analysis of the high-density one-component charged Bose gas predicting the ground-state energy asymptotics, the depletion law 1 - q_0 ~ c r_s^(3/4), and the gapped plasmon–Bogoliubov dispersion. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Ground State of the Charged Bose Gas",
+      "authors": [
+        "Marvin D. Girardeau"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRev.127.1809",
+      "location": "Physical Review 127, 1809–1818 (1962)",
+      "note": "Early variational pair-correlation analysis of the high-density charged Bose gas. No result from this paper is assumed."
+    },
+    {
+      "title": "The Thermodynamic Limit for Jellium",
+      "authors": [
+        "Elliott H. Lieb",
+        "Heide Narnhofer"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF01012066",
+      "location": "Journal of Statistical Physics 12, 291–310 (1975)",
+      "note": "Foundational proof of the existence of the thermodynamic limit for one-component jellium. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Ground State Energy of the One-Component Charged Bose Gas",
+      "authors": [
+        "Elliott H. Lieb",
+        "Jan Philip Solovej"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/s002200000353",
+      "location": "Communications in Mathematical Physics 217, 127–163 (2001)",
+      "note": "Landmark rigorous proof of Foldy's high-density ground-state energy lower bound for the one-component charged Bose gas via box localization and Bogoliubov estimates. Here all Foldy lower and upper energy bounds, depletion limits, and response estimates are proved directly from scratch on the periodic cube without invoking results from this paper."
+    },
+    {
+      "title": "Ground State Energy of the Two-Component Charged Bose Gas",
+      "authors": [
+        "Elliott H. Lieb",
+        "Jan Philip Solovej"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/s00220-004-1144-1",
+      "location": "Communications in Mathematical Physics 252, 485–534 (2004)",
+      "note": "Companion rigorous analysis of the two-component charged Bose gas extending Foldy asymptotics. No result from this paper is assumed."
+    },
+    {
+      "title": "Upper Bounds to the Ground State Energies of the One- and Two-Component Charged Bose Gases",
+      "authors": [
+        "Jan Philip Solovej"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/s00220-006-0020-6",
+      "location": "Communications in Mathematical Physics 266, 797–818 (2006)",
+      "note": "Rigorous upper bound matching Foldy's high-density energy for charged Bose gases. Here finite-volume paired canonical trial states and dyadic quartic bounds are proved from scratch in CoulombBEC/FoldyUpper.lean."
+    },
+    {
+      "title": "The Stability of Matter in Quantum Mechanics",
+      "authors": [
+        "Elliott H. Lieb",
+        "Robert Seiringer"
+      ],
+      "type": "book",
+      "relationship": "background",
+      "id": "https://doi.org/10.1017/CBO9780511819681",
+      "location": "Cambridge University Press, Cambridge (2010)",
+      "note": "Monograph on rigorous Coulomb many-body quantum mechanics and charged Bose gases. No theorem from this book is assumed."
+    },
+    {
+      "title": "Atomic Theory of the Two-Fluid Model of Liquid Helium",
+      "authors": [
+        "R. P. Feynman"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRev.94.262",
+      "location": "Physical Review 94, 262–277 (1954)",
+      "note": "Physical background for the f-sum rule and the Feynman–Bijl relation connecting the static structure factor S(p) and collective excitation energy. No theorem from this paper is assumed."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/cubic-bose-hubbard-bec-lean/tree/7a1e0cbc6633c42036516b65c4211b0ca1f0aad2",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 Lean 4.36.0 repository sharing the Lean/Mathlib toolchain pins and Comparator workflow. Eleven internal detour and tile modules (CoulombBEC/PeriodicDetours.lean, TileAverages.lean, TileCost.lean, TileDisplacement.lean, TileDraws.lean, TileExpansion.lean, TileMultiplier.lean, TileRateSum.lean, TileRates.lean, TileReveal.lean, and TileScales.lean) adapt the combinatorial periodic-detour and packed-witness constructions from BH/ChoicesOfPaths.lean (blob 39189a8a4f819821d2c433f6269b2048c65e4f12) to inverse-square transverse decay on the periodic continuum grid. All physical model definitions, analytical estimates, and all 90 comparison targets are independent."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.quant-gas",
+      "cond-mat.stat-mech"
+    ],
+    "msc2020": [
+      "81V70",
+      "81V73",
+      "82B10"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0 on Linux. The agent designed and wrote the Lean definitions, formal proofs, independent specification, documentation, and verification scripts. Rational interval enclosures in scripts/constants.py and docs/constants.out are independent numerical cross-checks and do not enter any Lean proof.",
+        "prompting_notes": "The author supplied the physical model, formalization targets, analytical objectives, and verification requirements (zero sorryAx in proofs, Lean's three standard axioms only, and dual-kernel comparison via Lean's default kernel and con-ron)."
+      }
+    ]
+  },
+  "status": {
+    "scope": "All 90 comparison targets listed in comparator.json (exposed by Solution.lean) and their complete 1,374-module proof closure (Solution.lean plus all 1,373 modules under CoulombBEC/, with 0 unused Lean modules) are proved from first principles, with no proof module importing Challenge.lean. Each of the 90 independent theorem declarations in Challenge.lean contains one intentional sorry placeholder; these 90 placeholders are excluded from the proof sorry counts.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "CoulombBEC.infrared_depletion",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.bog_eq",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.reference_weighted_summable",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.boxSum_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.band_error",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.joint_band_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.atomic_conversion",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.slab_detection",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.green_poisson",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.point_heat_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.coulomb_identity",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.ground_exists",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.complex_ground_exists",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.canonical_response",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.subcritical_bec",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.Eigen.regular",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.response_invariant",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.fSum_second",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.third_upper",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.deviation_bound",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.finite_bec",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.spread_pair_bound",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.foldy_lower",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.foldy_upper",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.uniform_static",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.spread_rate",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.static_and_spread_small",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.window_rate",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.window_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.finite_depletion",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.finite_distance",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.mesoscopic_errors",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.mesoscopic_coefficient",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.Ground.bottom",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.Ground.stationary",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.Ground.even",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.Ground.vacuum",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.Ground.only_sign",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.Ground.rest",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.Ground.no_elastic",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.ComplexGround.phase",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.ComplexGround.q_eq",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.complex_response_invariant",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.one_sided_fsum",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.complex_window_rate",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.complex_window_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.Ground.label_bound",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.Regular.contact_nonneg",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.hessian_formula",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.hessian_bounds",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.fourth_bound",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.contact_regular_bound",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.uniform_hessian",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.contact_deficit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.Bottom.synth_bound",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.Ground.electric",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.Ground.acceleration_line",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.densityForce_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.force_approximation",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.spread_residual",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.lower_all_boxes",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.one_sided_depletion",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.coefficient_lower",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.occupation_of_depletion",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.local_one_body",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.collision_bound",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.canonical_position",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.uniform_marginal",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.uniform_crowding",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.simultaneous_crowding",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.local_square_form",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.uniform_annulus",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.physical_residual",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.canonical_point_equation",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.uniform_velocity",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.longitudinal_concentration",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.longitudinal_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.uniform_shortage",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.tight_depletion",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.uniform_field",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.canonical_product",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.uniform_confined",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.all_box_errors",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.depletion_coefficient",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.uniform_depletion",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.uniform_bec",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.high_density_bec",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.atomic_depletion",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.longitudinal_rate",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "CoulombBEC.relative_concentration",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "Zero-mode totalization and division-by-zero conventions: in plasma units, green ℓ p = 1 / energy ℓ p and bog r = (plasma r - r²)² / (4 r² plasma r) both evaluate to 0 at p = 0 (r = 0) via Lean's x / 0 = 0 convention, while zeroPoint g 0, outside ψ 0, and radialWeight χ ℓ R 0 are explicitly set to 0. Theorems green_poisson, point_heat_limit, coulomb_identity, and bog_eq verify that these conventions encode the genuine neutralizing uniform background and the standard Bogoliubov profile away from p = 0. In canonical_point_equation, the pointwise decomposition G z = 1/(4π imageRadius ℓ z) + H z is stated for all z with imageRadius ℓ z ≤ ℓ/8; at z = 0 Lean's 1/0 = 0 gives G 0 = H 0, which occurs on a Haar-null diagonal set and does not affect the L² Fourier coefficients, the almost-everywhere eigen-equation, or any integral. In collisionTerm and radialCost, dividing by gap b ψ z vanishes identically on the elastic sector (gap = 0) via Lean's / 0 = 0; similarly fSum_second is stated for arbitrary p : Wave and degenerates to 0 = 0 at p = 0 (while every p ≠ 0 gives the genuine second moment of the probability f-sum measure). Spectral-measure and f-sum conventions: fSum t μ applies withDensity (ENNReal.ofReal (x/t)), truncating negative energies to 0 in the definition; canonical_response and one_sided_fsum independently prove that for p ≠ 0 the density response measure has strictly positive support (assigning zero mass to (-∞, 0], since Ground.bottom rules out negative excitation gaps and Ground.no_elastic eliminates the elastic atom at 0), exact first moment energy ℓ p, and total f-sum probability 1. Dark eigenstates with zero density matrix element ⟨g, ρ_p u⟩ = 0 are permitted and contribute zero weight; no bulk spectral gap for all excitations at fixed density is claimed. Parameter ranges and edge cases: Box requires N > 0 and ℓ > 0; ground-state existence, uniqueness up to phase, H² regularity, point-charge eigen-equation, and one-sided f-sum hold for every Box; canonical_product requires ℓ > 2; uniform BEC, depletion, occupation distance, local one-body kernel, position statistics, and all-mode relative/bounded-band response concentration require ℓ ≥ 1; depletion_coefficient and atomic_depletion take ℓ → ∞ and d → ∞ (equivalently r_s ↓ 0) jointly at arbitrary relative rates; uniform_shortage, uniform_field, and uniform_confined require ℓ > 2R, ℓ > 6(T + R), and ℓ > 6R respectively (for an existential absolute radius R ≥ 40). In longitudinal_concentration, the momentum-squared ceiling M ranges over all ℝ (vacuous for M ≤ 0). In uniform_confined, the dyadic time mesh has 2^D - 1 interior steps (at D = 0, n = 0 gives endpoints only) and the eventual depth threshold D₀ may depend on the box, centre family, and horizon τ. In shortLoad, the integrand r / r² equals 1/r on (0, R]. For ℓ ≥ 1, the closed physical ball inBall ℓ of radius 1/(8π) < 1/2 ≤ ℓ/2 embeds without torus wraparound. Scope limits: the uniform BEC threshold D in uniform_bec and uniform_depletion is existential without a practical numerical constant; longitudinal_rate establishes relative squared spread O(‖p‖² / (d^(2/7) max(1, ‖p‖)³)) (hence absolute spread O(‖p‖² max(1, ‖p‖) / d^(2/7))), leaving the sharper O(‖p‖² / d) rate open. Independent rational enclosures in scripts/constants.py and docs/constants.out lie outside comparator.json."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified on 2026-12-26 UTC on Linux in a clean checkout from an empty project build directory (single clean build of Challenge and Solution with all 1,373 CoulombBEC/ modules, axiom audit of all 90 targets, separate-environment full type/body comparison of all 263 declarations, independent rational constant enclosure, isolated Verso rendering of all 90 Challenge statements, and Bubblewrap-isolated dual-kernel Lake Comparator verification with both con-ron --jobs=2 --verified and Lean's default kernel). Standalone packaging updated only the 11 attribution comment headers in PeriodicDetours.lean and Tile*.lean to reference the public GitHub repository takkyu2/cubic-bose-hubbard-bec-lean while keeping every non-comment byte of all 1,376 Lean files identically unchanged, and passed PalomarSubmission@063828e4 static contract validation. These checks constitute a local self-assessment and do not constitute independent peer review. See docs/Verification.md for full records."
+  },
+  "alignment": {
+    "targets": [
+      "CoulombBEC.infrared_depletion",
+      "CoulombBEC.bog_eq",
+      "CoulombBEC.reference_weighted_summable",
+      "CoulombBEC.boxSum_limit",
+      "CoulombBEC.band_error",
+      "CoulombBEC.joint_band_limit",
+      "CoulombBEC.atomic_conversion",
+      "CoulombBEC.slab_detection",
+      "CoulombBEC.green_poisson",
+      "CoulombBEC.point_heat_limit",
+      "CoulombBEC.coulomb_identity",
+      "CoulombBEC.ground_exists",
+      "CoulombBEC.complex_ground_exists",
+      "CoulombBEC.canonical_response",
+      "CoulombBEC.subcritical_bec",
+      "CoulombBEC.Eigen.regular",
+      "CoulombBEC.response_invariant",
+      "CoulombBEC.fSum_second",
+      "CoulombBEC.third_upper",
+      "CoulombBEC.deviation_bound",
+      "CoulombBEC.finite_bec",
+      "CoulombBEC.spread_pair_bound",
+      "CoulombBEC.foldy_lower",
+      "CoulombBEC.foldy_upper",
+      "CoulombBEC.uniform_static",
+      "CoulombBEC.spread_rate",
+      "CoulombBEC.static_and_spread_small",
+      "CoulombBEC.window_rate",
+      "CoulombBEC.window_limit",
+      "CoulombBEC.finite_depletion",
+      "CoulombBEC.finite_distance",
+      "CoulombBEC.mesoscopic_errors",
+      "CoulombBEC.mesoscopic_coefficient",
+      "CoulombBEC.Ground.bottom",
+      "CoulombBEC.Ground.stationary",
+      "CoulombBEC.Ground.even",
+      "CoulombBEC.Ground.vacuum",
+      "CoulombBEC.Ground.only_sign",
+      "CoulombBEC.Ground.rest",
+      "CoulombBEC.Ground.no_elastic",
+      "CoulombBEC.ComplexGround.phase",
+      "CoulombBEC.ComplexGround.q_eq",
+      "CoulombBEC.complex_response_invariant",
+      "CoulombBEC.one_sided_fsum",
+      "CoulombBEC.complex_window_rate",
+      "CoulombBEC.complex_window_limit",
+      "CoulombBEC.Ground.label_bound",
+      "CoulombBEC.Regular.contact_nonneg",
+      "CoulombBEC.hessian_formula",
+      "CoulombBEC.hessian_bounds",
+      "CoulombBEC.fourth_bound",
+      "CoulombBEC.contact_regular_bound",
+      "CoulombBEC.uniform_hessian",
+      "CoulombBEC.contact_deficit",
+      "CoulombBEC.Bottom.synth_bound",
+      "CoulombBEC.Ground.electric",
+      "CoulombBEC.Ground.acceleration_line",
+      "CoulombBEC.densityForce_limit",
+      "CoulombBEC.force_approximation",
+      "CoulombBEC.spread_residual",
+      "CoulombBEC.lower_all_boxes",
+      "CoulombBEC.one_sided_depletion",
+      "CoulombBEC.coefficient_lower",
+      "CoulombBEC.occupation_of_depletion",
+      "CoulombBEC.local_one_body",
+      "CoulombBEC.collision_bound",
+      "CoulombBEC.canonical_position",
+      "CoulombBEC.uniform_marginal",
+      "CoulombBEC.uniform_crowding",
+      "CoulombBEC.simultaneous_crowding",
+      "CoulombBEC.local_square_form",
+      "CoulombBEC.uniform_annulus",
+      "CoulombBEC.physical_residual",
+      "CoulombBEC.canonical_point_equation",
+      "CoulombBEC.uniform_velocity",
+      "CoulombBEC.longitudinal_concentration",
+      "CoulombBEC.longitudinal_limit",
+      "CoulombBEC.uniform_shortage",
+      "CoulombBEC.tight_depletion",
+      "CoulombBEC.uniform_field",
+      "CoulombBEC.canonical_product",
+      "CoulombBEC.uniform_confined",
+      "CoulombBEC.all_box_errors",
+      "CoulombBEC.depletion_coefficient",
+      "CoulombBEC.uniform_depletion",
+      "CoulombBEC.uniform_bec",
+      "CoulombBEC.high_density_bec",
+      "CoulombBEC.atomic_depletion",
+      "CoulombBEC.longitudinal_rate",
+      "CoulombBEC.relative_concentration"
+    ]
+  }
+}

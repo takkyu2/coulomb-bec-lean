@@ -1,0 +1,122 @@
+=== clean90.finish ===
+lean9-run profile acquired after 0.0s
+verified input inventory and previous stage outputs
+started UTC 2026-12-26T11:30:29Z
+mode=profile cpu.max=1600000 100000 memory.max=34359738368
+constants and all 90 axiom reports match the project records
+stage=bash scripts/compare.sh elapsed_s=219.47 user_s=20.23 sys_s=0.59 max_RSS_KiB=1163476 exit=0
+con-ron: accepted 69554 declarations (--verified)
+con-ron kernel accepts the solution
+Lean default kernel accepts the solution
+Your solution is okay!
+elapsed_total_s=219 cgroup_peak_bytes=3832913920
+8227980425	.lake/build
+7341766930	.lake/packages
+finished UTC 2026-12-26T11:34:09Z
+
+=== clean90.log ===
+/home/kou/work/lean9/coulomb-bec/tools/lean-4.37.0-rc2-linux/bin/con-ron: OK
+Resolving dependencies
+Building Challenge
+⚠ [18250/18252] Replayed Challenge
+warning: Challenge.lean:386:8: declaration uses `sorry`
+warning: Challenge.lean:398:8: declaration uses `sorry`
+warning: Challenge.lean:401:8: declaration uses `sorry`
+warning: Challenge.lean:404:8: declaration uses `sorry`
+warning: Challenge.lean:406:8: declaration uses `sorry`
+warning: Challenge.lean:409:8: declaration uses `sorry`
+warning: Challenge.lean:414:8: declaration uses `sorry`
+warning: Challenge.lean:418:8: declaration uses `sorry`
+warning: Challenge.lean:424:8: declaration uses `sorry`
+warning: Challenge.lean:428:8: declaration uses `sorry`
+warning: Challenge.lean:432:8: declaration uses `sorry`
+warning: Challenge.lean:437:8: declaration uses `sorry`
+warning: Challenge.lean:439:8: declaration uses `sorry`
+warning: Challenge.lean:441:8: declaration uses `sorry`
+warning: Challenge.lean:449:8: declaration uses `sorry`
+warning: Challenge.lean:456:8: declaration uses `sorry`
+warning: Challenge.lean:458:8: declaration uses `sorry`
+warning: Challenge.lean:461:8: declaration uses `sorry`
+warning: Challenge.lean:466:8: declaration uses `sorry`
+warning: Challenge.lean:471:8: declaration uses `sorry`
+warning: Challenge.lean:474:8: declaration uses `sorry`
+warning: Challenge.lean:477:8: declaration uses `sorry`
+warning: Challenge.lean:486:8: declaration uses `sorry`
+warning: Challenge.lean:489:8: declaration uses `sorry`
+warning: Challenge.lean:492:8: declaration uses `sorry`
+warning: Challenge.lean:496:8: declaration uses `sorry`
+warning: Challenge.lean:503:8: declaration uses `sorry`
+warning: Challenge.lean:511:8: declaration uses `sorry`
+warning: Challenge.lean:519:8: declaration uses `sorry`
+warning: Challenge.lean:531:8: declaration uses `sorry`
+warning: Challenge.lean:535:8: declaration uses `sorry`
+warning: Challenge.lean:541:8: declaration uses `sorry`
+warning: Challenge.lean:547:8: declaration uses `sorry`
+warning: Challenge.lean:554:8: declaration uses `sorry`
+warning: Challenge.lean:556:8: declaration uses `sorry`
+warning: Challenge.lean:559:8: declaration uses `sorry`
+warning: Challenge.lean:561:8: declaration uses `sorry`
+warning: Challenge.lean:563:8: declaration uses `sorry`
+warning: Challenge.lean:568:8: declaration uses `sorry`
+warning: Challenge.lean:570:8: declaration uses `sorry`
+warning: Challenge.lean:575:8: declaration uses `sorry`
+warning: Challenge.lean:578:8: declaration uses `sorry`
+warning: Challenge.lean:583:8: declaration uses `sorry`
+warning: Challenge.lean:587:8: declaration uses `sorry`
+warning: Challenge.lean:593:8: declaration uses `sorry`
+warning: Challenge.lean:598:8: declaration uses `sorry`
+warning: Challenge.lean:613:8: declaration uses `sorry`
+warning: Challenge.lean:618:8: declaration uses `sorry`
+warning: Challenge.lean:623:8: declaration uses `sorry`
+warning: Challenge.lean:626:8: declaration uses `sorry`
+warning: Challenge.lean:629:8: declaration uses `sorry`
+warning: Challenge.lean:636:8: declaration uses `sorry`
+warning: Challenge.lean:641:8: declaration uses `sorry`
+warning: Challenge.lean:645:8: declaration uses `sorry`
+warning: Challenge.lean:654:8: declaration uses `sorry`
+warning: Challenge.lean:662:8: declaration uses `sorry`
+warning: Challenge.lean:668:8: declaration uses `sorry`
+warning: Challenge.lean:675:8: declaration uses `sorry`
+warning: Challenge.lean:678:8: declaration uses `sorry`
+warning: Challenge.lean:685:8: declaration uses `sorry`
+warning: Challenge.lean:696:8: declaration uses `sorry`
+warning: Challenge.lean:703:8: declaration uses `sorry`
+warning: Challenge.lean:708:8: declaration uses `sorry`
+warning: Challenge.lean:713:8: declaration uses `sorry`
+warning: Challenge.lean:721:8: declaration uses `sorry`
+warning: Challenge.lean:732:8: declaration uses `sorry`
+warning: Challenge.lean:740:8: declaration uses `sorry`
+warning: Challenge.lean:743:8: declaration uses `sorry`
+warning: Challenge.lean:749:8: declaration uses `sorry`
+warning: Challenge.lean:757:8: declaration uses `sorry`
+warning: Challenge.lean:764:8: declaration uses `sorry`
+warning: Challenge.lean:772:8: declaration uses `sorry`
+warning: Challenge.lean:783:8: declaration uses `sorry`
+warning: Challenge.lean:795:8: declaration uses `sorry`
+warning: Challenge.lean:807:8: declaration uses `sorry`
+warning: Challenge.lean:817:8: declaration uses `sorry`
+warning: Challenge.lean:828:8: declaration uses `sorry`
+warning: Challenge.lean:838:8: declaration uses `sorry`
+warning: Challenge.lean:852:8: declaration uses `sorry`
+warning: Challenge.lean:861:8: declaration uses `sorry`
+warning: Challenge.lean:880:8: declaration uses `sorry`
+warning: Challenge.lean:913:8: declaration uses `sorry`
+warning: Challenge.lean:937:8: declaration uses `sorry`
+warning: Challenge.lean:943:8: declaration uses `sorry`
+warning: Challenge.lean:948:8: declaration uses `sorry`
+warning: Challenge.lean:953:8: declaration uses `sorry`
+warning: Challenge.lean:958:8: declaration uses `sorry`
+warning: Challenge.lean:963:8: declaration uses `sorry`
+warning: Challenge.lean:972:8: declaration uses `sorry`
+warning: Challenge.lean:979:8: declaration uses `sorry`
+Build completed successfully (18252 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, CoulombBEC.infrared_depletion, CoulombBEC.bog_eq, CoulombBEC.reference_weighted_summable, CoulombBEC.boxSum_limit, CoulombBEC.band_error, CoulombBEC.joint_band_limit, CoulombBEC.atomic_conversion, CoulombBEC.slab_detection, CoulombBEC.green_poisson, CoulombBEC.point_heat_limit, CoulombBEC.coulomb_identity, CoulombBEC.ground_exists, CoulombBEC.complex_ground_exists, CoulombBEC.canonical_response, CoulombBEC.subcritical_bec, CoulombBEC.Eigen.regular, CoulombBEC.response_invariant, CoulombBEC.fSum_second, CoulombBEC.third_upper, CoulombBEC.deviation_bound, CoulombBEC.finite_bec, CoulombBEC.spread_pair_bound, CoulombBEC.foldy_lower, CoulombBEC.foldy_upper, CoulombBEC.uniform_static, CoulombBEC.spread_rate, CoulombBEC.static_and_spread_small, CoulombBEC.window_rate, CoulombBEC.window_limit, CoulombBEC.finite_depletion, CoulombBEC.finite_distance, CoulombBEC.mesoscopic_errors, CoulombBEC.mesoscopic_coefficient, CoulombBEC.Ground.bottom, CoulombBEC.Ground.stationary, CoulombBEC.Ground.even, CoulombBEC.Ground.vacuum, CoulombBEC.Ground.only_sign, CoulombBEC.Ground.rest, CoulombBEC.Ground.no_elastic, CoulombBEC.ComplexGround.phase, CoulombBEC.ComplexGround.q_eq, CoulombBEC.complex_response_invariant, CoulombBEC.one_sided_fsum, CoulombBEC.complex_window_rate, CoulombBEC.complex_window_limit, CoulombBEC.Ground.label_bound, CoulombBEC.Regular.contact_nonneg, CoulombBEC.hessian_formula, CoulombBEC.hessian_bounds, CoulombBEC.fourth_bound, CoulombBEC.contact_regular_bound, CoulombBEC.uniform_hessian, CoulombBEC.contact_deficit, CoulombBEC.Bottom.synth_bound, CoulombBEC.Ground.electric, CoulombBEC.Ground.acceleration_line, CoulombBEC.densityForce_limit, CoulombBEC.force_approximation, CoulombBEC.spread_residual, CoulombBEC.lower_all_boxes, CoulombBEC.one_sided_depletion, CoulombBEC.coefficient_lower, CoulombBEC.occupation_of_depletion, CoulombBEC.local_one_body, CoulombBEC.collision_bound, CoulombBEC.canonical_position, CoulombBEC.uniform_marginal, CoulombBEC.uniform_crowding, CoulombBEC.simultaneous_crowding, CoulombBEC.local_square_form, CoulombBEC.uniform_annulus, CoulombBEC.physical_residual, CoulombBEC.canonical_point_equation, CoulombBEC.uniform_velocity, CoulombBEC.longitudinal_concentration, CoulombBEC.longitudinal_limit, CoulombBEC.uniform_shortage, CoulombBEC.tight_depletion, CoulombBEC.uniform_field, CoulombBEC.canonical_product, CoulombBEC.uniform_confined, CoulombBEC.all_box_errors, CoulombBEC.depletion_coefficient, CoulombBEC.uniform_depletion, CoulombBEC.uniform_bec, CoulombBEC.high_density_bec, CoulombBEC.atomic_depletion, CoulombBEC.longitudinal_rate, CoulombBEC.relative_concentration, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (20998 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, CoulombBEC.infrared_depletion, CoulombBEC.bog_eq, CoulombBEC.reference_weighted_summable, CoulombBEC.boxSum_limit, CoulombBEC.band_error, CoulombBEC.joint_band_limit, CoulombBEC.atomic_conversion, CoulombBEC.slab_detection, CoulombBEC.green_poisson, CoulombBEC.point_heat_limit, CoulombBEC.coulomb_identity, CoulombBEC.ground_exists, CoulombBEC.complex_ground_exists, CoulombBEC.canonical_response, CoulombBEC.subcritical_bec, CoulombBEC.Eigen.regular, CoulombBEC.response_invariant, CoulombBEC.fSum_second, CoulombBEC.third_upper, CoulombBEC.deviation_bound, CoulombBEC.finite_bec, CoulombBEC.spread_pair_bound, CoulombBEC.foldy_lower, CoulombBEC.foldy_upper, CoulombBEC.uniform_static, CoulombBEC.spread_rate, CoulombBEC.static_and_spread_small, CoulombBEC.window_rate, CoulombBEC.window_limit, CoulombBEC.finite_depletion, CoulombBEC.finite_distance, CoulombBEC.mesoscopic_errors, CoulombBEC.mesoscopic_coefficient, CoulombBEC.Ground.bottom, CoulombBEC.Ground.stationary, CoulombBEC.Ground.even, CoulombBEC.Ground.vacuum, CoulombBEC.Ground.only_sign, CoulombBEC.Ground.rest, CoulombBEC.Ground.no_elastic, CoulombBEC.ComplexGround.phase, CoulombBEC.ComplexGround.q_eq, CoulombBEC.complex_response_invariant, CoulombBEC.one_sided_fsum, CoulombBEC.complex_window_rate, CoulombBEC.complex_window_limit, CoulombBEC.Ground.label_bound, CoulombBEC.Regular.contact_nonneg, CoulombBEC.hessian_formula, CoulombBEC.hessian_bounds, CoulombBEC.fourth_bound, CoulombBEC.contact_regular_bound, CoulombBEC.uniform_hessian, CoulombBEC.contact_deficit, CoulombBEC.Bottom.synth_bound, CoulombBEC.Ground.electric, CoulombBEC.Ground.acceleration_line, CoulombBEC.densityForce_limit, CoulombBEC.force_approximation, CoulombBEC.spread_residual, CoulombBEC.lower_all_boxes, CoulombBEC.one_sided_depletion, CoulombBEC.coefficient_lower, CoulombBEC.occupation_of_depletion, CoulombBEC.local_one_body, CoulombBEC.collision_bound, CoulombBEC.canonical_position, CoulombBEC.uniform_marginal, CoulombBEC.uniform_crowding, CoulombBEC.simultaneous_crowding, CoulombBEC.local_square_form, CoulombBEC.uniform_annulus, CoulombBEC.physical_residual, CoulombBEC.canonical_point_equation, CoulombBEC.uniform_velocity, CoulombBEC.longitudinal_concentration, CoulombBEC.longitudinal_limit, CoulombBEC.uniform_shortage, CoulombBEC.tight_depletion, CoulombBEC.uniform_field, CoulombBEC.canonical_product, CoulombBEC.uniform_confined, CoulombBEC.all_box_errors, CoulombBEC.depletion_coefficient, CoulombBEC.uniform_depletion, CoulombBEC.uniform_bec, CoulombBEC.high_density_bec, CoulombBEC.atomic_depletion, CoulombBEC.longitudinal_rate, CoulombBEC.relative_concentration, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running con-ron kernel on solution
+con-ron: accepted 69554 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

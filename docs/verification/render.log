@@ -1,0 +1,159 @@
+=== render90.check ===
+https://github.com/PalomarRegistry/verso.git
+name = "PalomarChallengeRender"
+defaultTargets = ["Challenge"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[require]]
+name = "verso"
+git = "https://github.com/PalomarRegistry/verso.git"
+rev = "6674cf83c82a2c260bf5827d44e58f26568f7cbe"
+
+[[lean_lib]]
+name = "Challenge"
+srcDir = "."
+roots = ["Challenge"]
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+mathlib coordinates https://github.com/leanprover-community/mathlib4 v4.36.0
+html bytes 3373991 target names 90 missing [] hash 0a299ccf980838a4141e11d51247bb3c799de1d533d1752344e84e6f6e5e2362
+
+=== render90.log ===
+lean9-run check acquired after 0.0s
+0a299ccf980838a4141e11d51247bb3c799de1d533d1752344e84e6f6e5e2362  Challenge.lean
+verso_commit 6674cf83c82a2c260bf5827d44e58f26568f7cbe
+challenge_sha256 0a299ccf980838a4141e11d51247bb3c799de1d533d1752344e84e6f6e5e2362
+warning: manifest out of date: git url of dependency 'mathlib' changed; use `lake update mathlib` to update it
+warning: manifest out of date: git revision of dependency 'mathlib' changed; use `lake update mathlib` to update it
+⚠ [18618/18620] Built Challenge (4.0s)
+warning: Challenge.lean:386:8: declaration uses `sorry`
+warning: Challenge.lean:398:8: declaration uses `sorry`
+warning: Challenge.lean:401:8: declaration uses `sorry`
+warning: Challenge.lean:404:8: declaration uses `sorry`
+warning: Challenge.lean:406:8: declaration uses `sorry`
+warning: Challenge.lean:409:8: declaration uses `sorry`
+warning: Challenge.lean:414:8: declaration uses `sorry`
+warning: Challenge.lean:418:8: declaration uses `sorry`
+warning: Challenge.lean:424:8: declaration uses `sorry`
+warning: Challenge.lean:428:8: declaration uses `sorry`
+warning: Challenge.lean:432:8: declaration uses `sorry`
+warning: Challenge.lean:437:8: declaration uses `sorry`
+warning: Challenge.lean:439:8: declaration uses `sorry`
+warning: Challenge.lean:441:8: declaration uses `sorry`
+warning: Challenge.lean:449:8: declaration uses `sorry`
+warning: Challenge.lean:456:8: declaration uses `sorry`
+warning: Challenge.lean:458:8: declaration uses `sorry`
+warning: Challenge.lean:461:8: declaration uses `sorry`
+warning: Challenge.lean:466:8: declaration uses `sorry`
+warning: Challenge.lean:471:8: declaration uses `sorry`
+warning: Challenge.lean:474:8: declaration uses `sorry`
+warning: Challenge.lean:477:8: declaration uses `sorry`
+warning: Challenge.lean:486:8: declaration uses `sorry`
+warning: Challenge.lean:489:8: declaration uses `sorry`
+warning: Challenge.lean:492:8: declaration uses `sorry`
+warning: Challenge.lean:496:8: declaration uses `sorry`
+warning: Challenge.lean:503:8: declaration uses `sorry`
+warning: Challenge.lean:511:8: declaration uses `sorry`
+warning: Challenge.lean:519:8: declaration uses `sorry`
+warning: Challenge.lean:531:8: declaration uses `sorry`
+warning: Challenge.lean:535:8: declaration uses `sorry`
+warning: Challenge.lean:541:8: declaration uses `sorry`
+warning: Challenge.lean:547:8: declaration uses `sorry`
+warning: Challenge.lean:554:8: declaration uses `sorry`
+warning: Challenge.lean:556:8: declaration uses `sorry`
+warning: Challenge.lean:559:8: declaration uses `sorry`
+warning: Challenge.lean:561:8: declaration uses `sorry`
+warning: Challenge.lean:563:8: declaration uses `sorry`
+warning: Challenge.lean:568:8: declaration uses `sorry`
+warning: Challenge.lean:570:8: declaration uses `sorry`
+warning: Challenge.lean:575:8: declaration uses `sorry`
+warning: Challenge.lean:578:8: declaration uses `sorry`
+warning: Challenge.lean:583:8: declaration uses `sorry`
+warning: Challenge.lean:587:8: declaration uses `sorry`
+warning: Challenge.lean:593:8: declaration uses `sorry`
+warning: Challenge.lean:598:8: declaration uses `sorry`
+warning: Challenge.lean:613:8: declaration uses `sorry`
+warning: Challenge.lean:618:8: declaration uses `sorry`
+warning: Challenge.lean:623:8: declaration uses `sorry`
+warning: Challenge.lean:626:8: declaration uses `sorry`
+warning: Challenge.lean:629:8: declaration uses `sorry`
+warning: Challenge.lean:636:8: declaration uses `sorry`
+warning: Challenge.lean:641:8: declaration uses `sorry`
+warning: Challenge.lean:645:8: declaration uses `sorry`
+warning: Challenge.lean:654:8: declaration uses `sorry`
+warning: Challenge.lean:662:8: declaration uses `sorry`
+warning: Challenge.lean:668:8: declaration uses `sorry`
+warning: Challenge.lean:675:8: declaration uses `sorry`
+warning: Challenge.lean:678:8: declaration uses `sorry`
+warning: Challenge.lean:685:8: declaration uses `sorry`
+warning: Challenge.lean:696:8: declaration uses `sorry`
+warning: Challenge.lean:703:8: declaration uses `sorry`
+warning: Challenge.lean:708:8: declaration uses `sorry`
+warning: Challenge.lean:713:8: declaration uses `sorry`
+warning: Challenge.lean:721:8: declaration uses `sorry`
+warning: Challenge.lean:732:8: declaration uses `sorry`
+warning: Challenge.lean:740:8: declaration uses `sorry`
+warning: Challenge.lean:743:8: declaration uses `sorry`
+warning: Challenge.lean:749:8: declaration uses `sorry`
+warning: Challenge.lean:757:8: declaration uses `sorry`
+warning: Challenge.lean:764:8: declaration uses `sorry`
+warning: Challenge.lean:772:8: declaration uses `sorry`
+warning: Challenge.lean:783:8: declaration uses `sorry`
+warning: Challenge.lean:795:8: declaration uses `sorry`
+warning: Challenge.lean:807:8: declaration uses `sorry`
+warning: Challenge.lean:817:8: declaration uses `sorry`
+warning: Challenge.lean:828:8: declaration uses `sorry`
+warning: Challenge.lean:838:8: declaration uses `sorry`
+warning: Challenge.lean:852:8: declaration uses `sorry`
+warning: Challenge.lean:861:8: declaration uses `sorry`
+warning: Challenge.lean:880:8: declaration uses `sorry`
+warning: Challenge.lean:913:8: declaration uses `sorry`
+warning: Challenge.lean:937:8: declaration uses `sorry`
+warning: Challenge.lean:943:8: declaration uses `sorry`
+warning: Challenge.lean:948:8: declaration uses `sorry`
+warning: Challenge.lean:953:8: declaration uses `sorry`
+warning: Challenge.lean:958:8: declaration uses `sorry`
+warning: Challenge.lean:963:8: declaration uses `sorry`
+warning: Challenge.lean:972:8: declaration uses `sorry`
+warning: Challenge.lean:979:8: declaration uses `sorry`
+✔ [18619/18620] Built PalomarChallengeRender/Challenge:literate (6.7s)
+Build completed successfully (18620 jobs).
+warning: manifest out of date: git url of dependency 'mathlib' changed; use `lake update mathlib` to update it
+warning: manifest out of date: git revision of dependency 'mathlib' changed; use `lake update mathlib` to update it
+3373991 .lake/html-0a299ccf980838a4141e11d51247bb3c799de1d533d1752344e84e6f6e5e2362/Challenge/index.html
+07cf4377a9874220eecbfddf561256cc3295c3e8f43e21bcdb87a0e1ad22b1d4  .lake/html-0a299ccf980838a4141e11d51247bb3c799de1d533d1752344e84e6f6e5e2362/Challenge/index.html
+	Command being timed: "bash scripts/render.sh"
+	User time (seconds): 0.21
+	System time (seconds): 0.03
+	Percent of CPU this job got: 0%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:25.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 86664
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 18551
+	Voluntary context switches: 116
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 1472
+	File system outputs: 168
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+cgroup_peak_bytes=19145515008

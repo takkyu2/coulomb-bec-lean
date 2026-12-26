@@ -1,0 +1,75 @@
+=== clean90.setup ===
+git tree 5f0d7661ae1f79e577944bfc0504fc2d2afb8468
+input SHA256 verification passed
+2f5db1f9d7d4c6845375e8fb4c98a9de750560755ea0482a2131246ac04a6f0f  /home/kou/work/lean9/coulomb-bec/logs/clean90.inputs
+1459 /home/kou/work/lean9/coulomb-bec/logs/clean90.inputs
+Sat Dec 26 11:08:07 UTC 2026
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       581G  347G  234G  60% /
+               total        used        free      shared  buff/cache   available
+Mem:           247Gi        31Gi        52Gi       1.2Mi       165Gi       215Gi
+Swap:             0B          0B          0B
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de  /home/kou/work/lean9/coulomb-bec/tools/lean-4.37.0-rc2-linux/bin/con-ron
+checkout files 1459 bytes 4666679
+toolchain leanprover/lean4:v4.36.0 mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842 git packages 9
+Challenge 990 lines 55274 bytes 90 targets
+Lean files 1376 Solution project modules 1374 max lines 990 unused 0
+SHA256 of ordered local modules (name NUL source NUL) dd1008517faeeeeb70022530cc11cedf1088742b259aeb8ef39236dce3052aab
+Human names are present. Approval and authorship require separate confirmation.
+da3848c7ad9afbcc0b500209447885d2578bd38a
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+lean9-run bulk acquired after 0.0s
+dependency copy elapsed_s=28.20 peak_RSS_KiB=2168
+dependency-cache-only, no project build
+7.3G	.lake/packages
+
+=== clean90.report ===
+lean9-run profile acquired after 0.0s
+started UTC 2026-12-26T11:09:07Z
+mode=profile cpu.max=1600000 100000 memory.max=34359738368
+profile uses 5 Lake workers, -j1 for each source, one worker for the later checks
+stage=env LEAN_NUM_THREADS=5 lake build Solution Challenge elapsed_s=1228.69 user_s=2755.54 sys_s=412.86 max_RSS_KiB=3210016 exit=0
+Build completed successfully (21001 jobs).
+project_modules_built=1373
+0f5de004825632818f3f7fc9a78145a95b34f665c45a606c2873d6bd9795f42f  /home/kou/work/lean9/coulomb-bec/logs/clean90.build
+cgroup_after_build_bytes=10925146112
+stage=lake env lean -j1 Axioms.lean elapsed_s=2.04 user_s=1.44 sys_s=0.61 max_RSS_KiB=3903104 exit=0
+Full type printouts and universe parameters agree for 263 declarations including 166 definitions and 7 structure declarations
+stage=python3 -B scripts/types.py elapsed_s=7.16 user_s=5.43 sys_s=1.48 max_RSS_KiB=7210688 exit=0
+18666b029d13bcdd7bc10e773bccc1c50e7ebb9b41b3571a1ac2afc3642ebb0c  .lake/audit/Challenge.types
+18666b029d13bcdd7bc10e773bccc1c50e7ebb9b41b3571a1ac2afc3642ebb0c  .lake/audit/Solution.types
+checkout files 1459 bytes 4666679
+toolchain leanprover/lean4:v4.36.0 mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842 git packages 9
+Challenge 990 lines 55274 bytes 90 targets
+Lean files 1376 Solution project modules 1374 max lines 990 unused 0
+SHA256 of ordered local modules (name NUL source NUL) dd1008517faeeeeb70022530cc11cedf1088742b259aeb8ef39236dce3052aab
+checked axiom reports 90
+Human names are present. Approval and authorship require separate confirmation.
+Traceback (most recent call last):
+  File "/home/kou/work/lean9/coulomb-bec/clean90/scripts/constants.py", line 11, in <module>
+    from fractions import Fraction as Q
+  File "/usr/lib/python3.12/fractions.py", line 7, in <module>
+    import functools
+  File "/usr/lib/python3.12/functools.py", line 22, in <module>
+    from types import GenericAlias
+  File "/home/kou/work/lean9/coulomb-bec/clean90/scripts/types.py", line 3, in <module>
+    import json
+  File "/usr/lib/python3.12/json/__init__.py", line 106, in <module>
+    from .decoder import JSONDecoder, JSONDecodeError
+  File "/usr/lib/python3.12/json/decoder.py", line 3, in <module>
+    import re
+  File "/usr/lib/python3.12/re/__init__.py", line 124, in <module>
+    import enum
+  File "/usr/lib/python3.12/enum.py", line 3, in <module>
+    from types import MappingProxyType, DynamicClassAttribute
+ImportError: cannot import name 'MappingProxyType' from partially initialized module 'types' (most likely due to a circular import) (/home/kou/work/lean9/coulomb-bec/clean90/scripts/types.py)

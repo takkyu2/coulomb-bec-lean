@@ -1,0 +1,21 @@
+module
+public import CoulombBEC.Asymptotics
+public import CoulombBEC.ComplexResponse
+public import CoulombBEC.HessianRate
+public import CoulombBEC.DensityForce
+public import CoulombBEC.OneSided
+public import CoulombBEC.OneBody
+public import CoulombBEC.CollisionSource
+public import CoulombBEC.PositionStatistics
+public import CoulombBEC.StatisticsBounds
+public import CoulombBEC.PhysicalResidual
+public import CoulombBEC.CanonicalEquation
+public import CoulombBEC.UniformResponse
+public import CoulombBEC.UniformShortage
+public import CoulombBEC.WindowLimit
+public import CoulombBEC.UniformField
+public import CoulombBEC.CanonicalProduct
+public import CoulombBEC.UniformConfined
+public import CoulombBEC.AllBoxDepletion
+public import CoulombBEC.AtomicDepletion
+public import CoulombBEC.AllFrequencies
